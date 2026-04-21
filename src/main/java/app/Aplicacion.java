@@ -14,6 +14,7 @@ import model.EmpleadoVentas;
 import model.EmpleadoTemporal;
 import model.Empresa;
 
+
 import javax.swing.*;
 
 public class Aplicacion {
@@ -40,7 +41,7 @@ public class Aplicacion {
 
         while (!salir) {
             String menu = """
-                       MENU ZOO Fauna del Quindío 
+                       MENU  Uniuindío 
                     1 Lista de Empleados
                     2 Agregar Empleado
                     3 Buscar Empleado
@@ -209,8 +210,10 @@ public class Aplicacion {
             }
 
         } catch (Exception e) {
+            e.printStackTrace();
             JOptionPane.showMessageDialog(null, "Error en datos: " + e.getMessage());
         }
+
 
         return null;
     }

@@ -2,13 +2,13 @@ package model;
 
 public abstract class Empleado {
 
-    private String nombre;
-    private String documento;
-    private int edad;
-    private float salarioBase;
-    private CategoriaEmpleado categoria;
-    private float descuentoSalud;
-    private float descuentoPension;
+    protected String nombre;
+    protected String documento;
+    protected int edad;
+    protected float salarioBase;
+    protected CategoriaEmpleado categoria;
+    protected float descuentoSalud;
+    protected float descuentoPension;
 
     public Empleado(String nombre, String documento, int edad,
                     float salarioBase,
